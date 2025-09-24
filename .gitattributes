@@ -1,0 +1,2 @@
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+public/retreat-background.mp4 filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Core neutrals */
+  --white: #ffffff;
+  --soft-white: #f8f9fa;
+  --light-gray: #e9ecef;
+
+  /* Text */
+  --primary-text: #1f2937; /* slate-800 */
+  --secondary-text: #6b7280; /* gray-500 */
+  --muted-text: #9ca3af; /* gray-400 */
+
+  /* Blues */
+  --trustworthy-blue: #2563eb; /* blue-600 */
+  --blue-light: #dbeafe; /* blue-100 */
+  --blue-hover: #1d4ed8; /* blue-700 */
+
+  /* Greens */
+  --growth-green: #16a34a; /* green-600 */
+  --green-light: #dcfce7; /* green-100 */
+  --green-hover: #15803d; /* green-700 */
+
+  /* Purples */
+  --reflective-purple: #7c3aed; /* violet-600 */
+  --purple-light: #efe9fe; /* custom soft */
+  --purple-hover: #6d28d9; /* violet-700 */
+
+  /* Corals / Reds */
+  --warm-coral: #f97316; /* orange-500 leaning coral */
+  --coral-light: #ffedd5; /* orange-100 */
+  --coral-hover: #ea580c; /* orange-600 */
+
+  /* Ambers */
+  --optimistic-amber: #f59e0b; /* amber-500 */
+  --amber-light: #fef3c7; /* amber-100 */
+  --amber-hover: #d97706; /* amber-600 */
+
+  /* Teals */
+  --healing-teal: #14b8a6; /* teal-500 */
+  --teal-light: #ccfbf1; /* teal-100 */
+  --teal-hover: #0d9488; /* teal-600 */
+}
+
+body {
+  background-color: var(--soft-white);
+  color: var(--primary-text);
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
